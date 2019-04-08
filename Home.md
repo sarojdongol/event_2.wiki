@@ -1,1 +1,1 @@
-![Managed Streaming for Kafka](https://www.i2k2.com/wp-content/uploads/2018/12/Amazon-Kafka.png)
+![Managed Streaming For Kafka](ttps://s3.amazonaws.com/event019-01/apache-kafka.png)
