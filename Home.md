@@ -1,1 +1,1 @@
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjN_-X9hcDhAhWFTX0KHdngCywQjRx6BAgBEAU&url=https%3A%2F%2Fmedium.com%2Ftechtrument%2Fbuilding-multi-datacenter-applications-using-kafka-8e1ba1a1be66&psig=AOvVaw38xBhX8EGHh8Dq4KjgfqiY&ust=1554797441362302
+![Apache Kafka](https://cdn-images-1.medium.com/max/1200/1*OfFc2YQJh8c5uBtcL10Gxw.jpeg)
