@@ -1,1 +1,1 @@
-![Managed Streaming For Kafka](https://s3.amazonaws.com/event019-01/apache-kafka.png)
+![Managed Streaming For Kafka](https://s3.amazonaws.com/event019-01/Amazon-Kafka.png)
