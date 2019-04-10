@@ -5,6 +5,6 @@ Final Day Plan.
 
 Next Level:
 
-3. Consume it and perform some transformation(need more idea).
+3. Consume it and perform some transformation(need more idea). Then ingest into another kafka topic. 
 
 
