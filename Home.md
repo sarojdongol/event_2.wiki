@@ -1,9 +1,3 @@
-                      ###    **Amazon Managed Streaming Kafka (MSK)**
-***
- ### 
-
-![Managed Streaming For Kafka](https://s3.amazonaws.com/event019-01/Amazon-Kafka.png)
-
 
 [Links To Read]
 
