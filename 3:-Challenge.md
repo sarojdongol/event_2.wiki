@@ -39,5 +39,3 @@ Provide output of describe topic command:
 **command:**
 **$history **
 **$ps -aux | egrep -i "zookeeper|kafka"**
-[04/15/19 06:03 PM] Gade, Kishore: eifjccgifndjfnnrjljkfngjhrnrtfthnivbluhndldn
-eifjccgifndjjrgcjinkgrijkbjuguhntehijjtenbgr
