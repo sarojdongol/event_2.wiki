@@ -37,5 +37,7 @@ Provide output of describe topic command:
 5. Send your command history from both the broker nodes and screenshot of the same. 
 
 **command:**
+
 **$history **
+
 **$ps -aux | egrep -i "zookeeper|kafka"**
