@@ -1,5 +1,4 @@
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
-**Challenge Details:(email address: syd-ana-l2h@amazon.com)**
+
 
 Kafka version = 2.1.1
 Instance Type =  t2.xlarge
@@ -7,6 +6,7 @@ Instance Type =  t2.xlarge
 Use following configuration detail:
 
 log-directory use = /home/ec2-user/kafka-log
+
 broker port    = 9092
  
 1. Setup Kafka cluster with 2 nodes.
